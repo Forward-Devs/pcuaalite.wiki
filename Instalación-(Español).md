@@ -32,8 +32,8 @@ _Una vez instalado el proyecto ingresar a la carpeta raíz con CMD,_ **ejemplo `
 
 **2) `php artisan db:seed`**
 
-## Run/Ejecutar
+**Run / Ejecutar**
 
-Ingresamos a nuestra web, siguiendo este ejemplo deberás ingresar a "http://localhost/pcu/public"
+_Ingresamos a nuestra web, siguiendo este ejemplo deberás ingresar a "http://localhost/pcu/public"_
 
-Si estás en un hosting recuerda definir el directorio root en la carpeta public.
+_**Si estás en un hosting recuerda definir el directorio root en la carpeta public.**_
