@@ -1,4 +1,6 @@
-# Instalación
+![](https://i.imgur.com/y5oOAoX.jpg)
+
+## Instalación
 
 ## Composer
 
