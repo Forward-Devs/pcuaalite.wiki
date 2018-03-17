@@ -1,33 +1,36 @@
 ![](https://i.imgur.com/y5oOAoX.jpg)
 
-## Instalación
+**## Instalación**
 
-## Composer
+### _Composer_
 
-**Tener instalado composer**
-Descarga composer: https://getcomposer.org/download/
+### **Tener instalado composer**
 
-## 1) Descarga
+_Descarga composer: https://getcomposer.org/download/_
 
-Ejecutar el comando `composer create-project forwarddevs/pcuaalite nombre-proyecto` remplazando "nombre-proyecto" por el nombre de la carpeta a crear, por ejemplo "composer create-project forwarddevs/pcuaalite pcu".
+**1. - Descarga**
 
-## 2) Configuración
+_Ejecutar el comando_ **`composer create-project forwarddevs/pcuaalite nombre-proyecto`** _remplazando "nombre-proyecto" por el nombre de la carpeta a crear, por ejemplo_  _composer create-project forwarddevs/pcuaalite pcu._
 
-En la carpeta raíz del proyecto nos encontraremos con el archivo ".env".
+**2. - Configuración**
 
-Debemos crear una base de datos y configurarla.
+_En la carpeta raíz del proyecto nos encontraremos con el archivo_ **".env".**
 
-Remplazar los valores de 
-`DB_HOST` por el HOST de nuestra database.
-`DB_DATABASE` por el nombre de la database.
-`DB_USERNAME` por el usuario.
-`DB_PASSWORD` por la contraseña de nuestra database.
+_Debemos crear una **base de datos y configurarla.**_
 
-## 3) Instalación.
+_Remplazar los valores de_
+**`DB_HOST`** _por el HOST de nuestra database._
+**`DB_DATABASE`** _por el nombre de la database._
+**`DB_USERNAME`** _por el usuario._
+**`DB_PASSWORD`** _por la contraseña de nuestra database._
 
-Una vez instalado el proyecto ingresar a la carpeta raíz con CMD, ejemplo `cd pcu` y ejecutar los comandos:
-1) `php artisan migrate`
-2) `php artisan db:seed`
+**3. - Instalación**
+
+_Una vez instalado el proyecto ingresar a la carpeta raíz con CMD,_ **ejemplo `cd pcu`** _y ejecutar los comandos_:
+
+**1) `php artisan migrate`**
+
+**2) `php artisan db:seed`**
 
 ## Run/Ejecutar
 
